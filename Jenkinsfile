@@ -22,8 +22,8 @@ pipeline {
                 script {
                     echo '使用 Docker Compose 构建镜像并启动（内含 Maven/Node 构建）...'
                     sh """
-                        docker-compose -f ${COMPOSE_FILE} build --no-cache
-                        docker-compose -f ${COMPOSE_FILE} up -d
+                        docker compose -f ${COMPOSE_FILE} build --no-cache
+                        docker compose -f ${COMPOSE_FILE} up -d
                     """
                 }
             }
